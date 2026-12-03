@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Praktične informacije, lokacija, delovni čas in pregledna tabela storitev podjetja Beecom računalniki.">
+    <meta name="keywords" content="delovni čas, lokacija, cenik storitev, urnik, A1 Slovenska Bistrica">
+    <meta name="author" content="Timi Marolt">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/informacije.css">
+    <script src="script.js"></script>
+    <title>Praktične informacije - Beecom računalniki & A1 Partner</title>
+</head>
+<body>
+    <header>
+        <h1>Praktične informacije za obiskovalce</h1>
+        <p><em>Vse ključne informacije o lokaciji, delovnem času in ponudbi storitev na enem mestu</em></p>
+    </header>
+
+    <nav>
+        <h2>Navigacija po spletnem mestu</h2>
+        <ul>
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="dejavnost.html">Podrobnosti dejavnosti</a></li>
+            <li><strong>Praktične informacije</strong></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Lokacija in dostopnost</h2>
+            <p>Poslovalnica podjetja <strong>Beecom računalniki, Andrej Doberšek s.p.</strong> 
+                se nahaja na dostopni lokaciji v <strong>Slovenski Bistrici</strong>. 
+                Lokacija je prilagojena obiskovalcem, ki želijo hitro in brezskrbno urediti svoje 
+                zadeve z A1 ali prinesti računalnik v servis.</p>
+            <ul>
+                <li><strong>Naslov:</strong> Ljubljanska cesta 39, 2310 Slovenska Bistrica</li>
+                <li><strong>Parkiranje:</strong> Brezplačna parkirna mesta so na voljo neposredno ob poslovalnici.</li>
+                <li><strong>Dostopnost:</strong> Enostaven dostop za vse generacije.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Redni delovni čas</h2>
+            <p>Naše poslovanje poteka v spodaj navedenem času:</p>
+            <ul>
+                <li><strong>Ponedeljek - Petek:</strong> 09:00 - 18:00</li>
+                <li><strong>Sobota:</strong> 09:00 - 12:00</li>
+                <li><strong>Nedelja in prazniki:</strong> Zaprto</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Preglednica storitev in okvirnih rokov</h2>
+            <p>V spodnji tabeli so prikazane glavne vrste storitev, ki jih nudimo, ter predvideni čas izvedbe ali reševanja za posamezno storitev:</p>
+            
+            <table border="1" cellpadding="8" cellspacing="0">
+                <caption>Tabela 1: Pregled glavnih storitev in rokov izvedbe</caption>
+                <thead>
+                    <tr>
+                        <th>Vrsta storitve</th>
+                        <th>Področje delovanja</th>
+                        <th>Okviren čas izvedbe / ureditve</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Sklenitev novega A1 paketa</td>
+                        <td>Telekomunikacije</td>
+                        <td>15 do 30 minut</td>
+                    </tr>
+                    <tr>
+                        <td>Podaljšanje naročniške pogodbe</td>
+                        <td>Telekomunikacije</td>
+                        <td>10 do 20 minut</td>
+                    </tr>
+                    <tr>
+                        <td>Pregled in diagnostika računalnika</td>
+                        <td>Računalniški servis</td>
+                        <td>1 delovni dan</td>
+                    </tr>
+                    <tr>
+                        <td>Čiščenje prenosnika in menjava paste</td>
+                        <td>Računalniški servis</td>
+                        <td>1 do 2 delovna dneva</td>
+                    </tr>
+                    <tr>
+                        <td>Svetovanje za podjetja in s.p.</td>
+                        <td>Poslovne rešitve</td>
+                        <td>Po predhodnem dogovoru</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Okvirni izračun časa servisa</h2>
+            <p>Vnesite število naprav in ocenjeno zahtevnost okvare za informativni izračun trajanja popravila:</p>
+            
+            <div class="calculator-box">
+                <label for="stNaprav">Število naprav v okvari:</label><br>
+                <input type="number" id="stNaprav" value="1" min="1"><br><br>
+
+                <label for="zahtevnost">Zahtevnost težave (1 - enostavno, 2 - srednje, 3 - zapleteno):</label><br>
+                <input type="number" id="zahtevnost" value="1" min="1" max="3"><br><br>
+
+                <button type="button" id="izracunajBtn">Izračunaj čas</button>
+
+                <p id="rezultatIzracuna" style="font-weight: bold; margin-top: 15px;"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Beecom računalniki, Andrej Doberšek s.p. Vse pravice pridržane.</p>
+    </footer>
+</body>
+</html>

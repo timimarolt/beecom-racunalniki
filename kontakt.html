@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stopite v stik s podjetjem Beecom računalniki, Andrej Doberšek s.p. v Slovenski Bistrici preko kontaktnega obrazca.">
+    <meta name="keywords" content="kontakt, obrazec, povpraševanje, Beecom, A1 Slovenska Bistrica">
+    <meta name="author" content="Timi Marolt">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+    <title>Kontakt - Beecom računalniki & A1 Partner</title>
+</head>
+<body>
+    <header>
+        <h1>Kontaktirajte nas</h1>
+        <p><em>Tukaj smo za vaša vprašanja, naročila in tehnično pomoč</em></p>
+    </header>
+
+    <nav>
+        <h2>Navigacija po spletnem mestu</h2>
+        <ul>
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="dejavnost.html">Podrobnosti dejavnosti</a></li>
+            <li><a href="informacije.html">Praktične informacije</a></li>
+            <li><strong>Kontakt</strong></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Uradni kontaktni podatki</h2>
+            <p>Če želite, nas lahko kontaktirate tudi direktno preko spodnjih podatkov:</p>
+            <ul>
+                <li><strong>Naziv organizacije:</strong> Beecom računalniki, Andrej Doberšek s.p.</li>
+                <li><strong>Status:</strong> Pooblaščeni partner za A1 Slovenija</li>
+                <li><strong>Naslov poslovalnice:</strong> Ljubljanska cesta 39, 2310 Slovenska Bistrica</li>
+                <li><strong>Telefon:</strong> 040 411 683</li>
+                <li><strong>E-pošta:</strong> info@beecom.si</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Spletni kontaktni obrazec</h2>
+            <p>Izpolnite spodnji obrazec za oddajo vprašanja ali povpraševanja. Na vaše sporočilo bomo odgovorili v najkrajšem možnem času.</p>
+            
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Osebni podatki in kontakt</legend>
+                    
+                    <p>
+                        <label for="ime">Ime in priimek:</label><br>
+                        <input type="text" id="ime" name="ime" required placeholder="Vnesite vaše ime in priimek">
+                    </p>
+
+                    <p>
+                        <label for="email">Elektronski naslov:</label><br>
+                        <input type="email" id="email" name="email" required placeholder="primer@domena.si">
+                    </p>
+
+                    <p>
+                        <label for="telefon">Telefonska številka (opcijsko):</label><br>
+                        <input type="tel" id="telefon" name="telefon" placeholder="040 123 456">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Vsebina sporočila</legend>
+
+                    <p>
+                        <label for="razlog">Razlog za stik / Področje:</label><br>
+                        <select id="razlog" name="razlog" required>
+                            <option value="" disabled selected>Izberite razlog za stik</option>
+                            <option value="a1_mobilni">A1 Mobilni paket in naprave</option>
+                            <option value="a1_fiksni">A1 Fiksni internet / TV / Optika</option>
+                            <option value="servis">Računalniški servis in popravilo</option>
+                            <option value="poslovni">Poslovni paketi za s.p. / podjetja</option>
+                            <option value="ostalo">Splošno povpraševanje</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="sporocilo">Vaše sporočilo:</label><br>
+                        <textarea id="sporocilo" name="sporocilo" rows="5" cols="35" required placeholder="Napišite vaše vprašanje ali opis težave..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="submit" value="Pošlji povpraševanje">
+                    <input type="reset" value="Počisti obrazec">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Beecom računalniki, Andrej Doberšek s.p. Vse pravice pridržane.</p>
+    </footer>
+</body>
+</html>
