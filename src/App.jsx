@@ -1,122 +1,92 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useState } from 'react';
+import Domov from './components/Domov';
+import Dejavnost from './components/Dejavnost';
+import Informacije from './components/Informacije';
+import Kontakt from './components/Kontakt';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [aktivnaStran, setAktivnaStran] = useState('domov');
+
+  const naslovi = {
+    domov: {
+      h1: 'Beecom računalniki, Andrej Doberšek s.p.',
+      podnaslov: 'Vaš zanesljiv lokalni partner za telekomunikacije in računalništvo v Slovenski Bistrici',
+    },
+    dejavnost: {
+      h1: 'Podrobnosti dejavnosti in storitev',
+      podnaslov: 'Spoznajte celoten obseg našega delovanja kot A1 pooblaščeni partner',
+    },
+    informacije: {
+      h1: 'Praktične informacije za obiskovalce',
+      podnaslov: 'Vse ključne informacije o lokaciji, delovnem času in ponudbi storitev na enem mestu',
+    },
+    kontakt: {
+      h1: 'Kontaktirajte nas',
+      podnaslov: 'Tukaj smo za vaša vprašanja, naročila in tehnično pomoč',
+    },
+  };
 
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      <header>
+        <h1>{naslovi[aktivnaStran].h1}</h1>
+        <p><em>{naslovi[aktivnaStran].podnaslov}</em></p>
+      </header>
 
-      <div className="ticks"></div>
+      <nav>
+        <h2>Navigacija po spletnem mestu</h2>
+        <ul>
+          <li>
+            {aktivnaStran === 'domov' ? (
+              <strong>Domov</strong>
+            ) : (
+              <a href="#domov" onClick={(e) => { e.preventDefault(); setAktivnaStran('domov'); }}>
+                Domov
+              </a>
+            )}
+          </li>
+          <li>
+            {aktivnaStran === 'dejavnost' ? (
+              <strong>Podrobnosti dejavnosti</strong>
+            ) : (
+              <a href="#dejavnost" onClick={(e) => { e.preventDefault(); setAktivnaStran('dejavnost'); }}>
+                Podrobnosti dejavnosti
+              </a>
+            )}
+          </li>
+          <li>
+            {aktivnaStran === 'informacije' ? (
+              <strong>Praktične informacije</strong>
+            ) : (
+              <a href="#informacije" onClick={(e) => { e.preventDefault(); setAktivnaStran('informacije'); }}>
+                Praktične informacije
+              </a>
+            )}
+          </li>
+          <li>
+            {aktivnaStran === 'kontakt' ? (
+              <strong>Kontakt</strong>
+            ) : (
+              <a href="#kontakt" onClick={(e) => { e.preventDefault(); setAktivnaStran('kontakt'); }}>
+                Kontakt
+              </a>
+            )}
+          </li>
+        </ul>
+      </nav>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+      <main>
+        {aktivnaStran === 'domov' && <Domov />}
+        {aktivnaStran === 'dejavnost' && <Dejavnost />}
+        {aktivnaStran === 'informacije' && <Informacije />}
+        {aktivnaStran === 'kontakt' && <Kontakt />}
+      </main>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+      <footer>
+        <p>&copy; 2026 Beecom računalniki, Andrej Doberšek s.p. Vse pravice pridržane.</p>
+      </footer>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
