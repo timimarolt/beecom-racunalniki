@@ -1,0 +1,40 @@
+.service-section {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.service-section h3 {
+    color: #E30613;
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 5px;
+}
+
+.service-section ul {
+    padding-left: 20px;
+}
+
+.service-section li {
+    margin-bottom: 8px;
+}
+
+.media-content-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+}
+
+.media-content-box figure {
+    margin: 0;
+}
+
+.media-content-box img {
+    border-radius: 4px;
+}
+
