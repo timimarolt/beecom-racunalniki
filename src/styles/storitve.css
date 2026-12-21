@@ -1,0 +1,181 @@
+.active-link {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.filter-bar {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.filter-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.filter-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eeeeee;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.filter-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-reset {
+  background-color: #222222;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-reset:hover {
+  background-color: #444444;
+}
+
+.storitev-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.storitev-card-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.kategorija-badge {
+  display: inline-block;
+  width: fit-content;
+  background-color: #f1f1f1;
+  color: #222222;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.status-badge {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.status-badge.na-voljo {
+  background-color: #e6f4ea;
+  color: #1e7e34;
+}
+
+.status-badge.ni-na-voljo {
+  background-color: #fdecea;
+  color: #c82333;
+}
+
+.btn-podrobnosti {
+  display: inline-block;
+  margin-top: auto;
+  background-color: #E30613;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn-podrobnosti:hover {
+  background-color: #b5040e;
+}
+
+.status-box {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 30px;
+  text-align: center;
+}
+
+.error-box {
+  border-left: 4px solid #E30613;
+}
+
+.podrobnosti-card {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 25px;
+}
+
+.nazaj-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #E30613;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.podrobnosti-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  align-items: start;
+}
+
+.podrobnosti-img {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.podrobnosti-seznam {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 20px;
+}
+
+.podrobnosti-seznam li {
+  margin-bottom: 8px;
+}
