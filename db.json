@@ -1,0 +1,154 @@
+{
+  "storitve": [
+    {
+      "id": "1",
+      "naziv": "Sklenitev novega A1 mobilnega paketa",
+      "opis": "Pomoč pri izbiri optimalnega mobilnega paketa A1 Go! ali Alpha ter ureditev nove naročniške pogodbe.",
+      "kategorija": "Telekomunikacije A1",
+      "cena": 0,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": true,
+      "trajanje": "15 do 30 minut"
+    },
+    {
+      "id": "2",
+      "naziv": "Podaljšanje A1 naročniške pogodbe",
+      "opis": "Hitro podaljšanje obstoječega naročniškega razmerja s svetovanjem glede ugodnosti in nakupa novega telefona.",
+      "kategorija": "Telekomunikacije A1",
+      "cena": 0,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": true,
+      "trajanje": "10 do 20 minut"
+    },
+    {
+      "id": "3",
+      "naziv": "Preverjanje in priklop optičnega interneta",
+      "opis": "Preverjanje tehnične dostopnosti A1 optičnega omrežja na vašem naslovu in naročilo fiksnega interneta ter TV.",
+      "kategorija": "Telekomunikacije A1",
+      "cena": 0,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": true,
+      "trajanje": "20 minut"
+    },
+    {
+      "id": "4",
+      "naziv": "Prenos telefonske številke k A1",
+      "opis": "Ureditev vse potrebne dokumentacije za hiter in brezplačen prenos vaše obstoječe telefonske številke.",
+      "kategorija": "Telekomunikacije A1",
+      "cena": 0,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": true,
+      "trajanje": "15 minut"
+    },
+    {
+      "id": "5",
+      "naziv": "Prenos podatkov na nov pametni telefon",
+      "opis": "Varna selitev stikov, fotografij, aplikacij in nastavitev s starega telefona na novo napravo.",
+      "kategorija": "Telekomunikacije A1",
+      "cena": 20,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": false,
+      "trajanje": "30 do 60 minut"
+    },
+    {
+      "id": "6",
+      "naziv": "Pregled in diagnostika računalnika",
+      "opis": "Natančen pregled strojne in programske opreme za ugotavljanje vzroka počasnega delovanja ali okvare.",
+      "kategorija": "Računalniški servis",
+      "cena": 25,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": true,
+      "trajanje": "1 delovni dan"
+    },
+    {
+      "id": "7",
+      "naziv": "Čiščenje prenosnika in menjava termalne paste",
+      "opis": "Temeljito čiščenje prahu iz hladilnega sistema in nanos nove termalne paste za tišje in hladnejše delovanje.",
+      "kategorija": "Računalniški servis",
+      "cena": 45,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": true,
+      "trajanje": "1 do 2 delovna dneva"
+    },
+    {
+      "id": "8",
+      "naziv": "Namestitev operacijskega sistema Windows",
+      "opis": "Sveža namestitev sistema Windows, vseh gonilnikov, osnovnih programov in varnostnih posodobitev.",
+      "kategorija": "Računalniški servis",
+      "cena": 50,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": true,
+      "trajanje": "1 delovni dan"
+    },
+    {
+      "id": "9",
+      "naziv": "Nadgradnja diska na SSD in prenos sistema",
+      "opis": "Zamenjava starega trdega diska s hitrim SSD diskom ter kloniranje vseh vaših podatkov in programov.",
+      "kategorija": "Računalniški servis",
+      "cena": 60,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": true,
+      "trajanje": "1 do 2 delovna dneva"
+    },
+    {
+      "id": "10",
+      "naziv": "Odstranjevanje virusov in namestitev zaščite",
+      "opis": "Čiščenje zlonamerne programske opreme, oglasnih oken in nastavitev zanesljive protivirusne zaščite.",
+      "kategorija": "Računalniški servis",
+      "cena": 35,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": false,
+      "trajanje": "1 delovni dan"
+    },
+    {
+      "id": "11",
+      "naziv": "Svetovanje za poslovne A1 pakete",
+      "opis": "Analiza trenutne porabe in priprava prilagojene ponudbe mobilnih ter fiksnih paketov za s.p. in podjetja.",
+      "kategorija": "Poslovne rešitve",
+      "cena": 0,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": true,
+      "trajanje": "Po predhodnem dogovoru"
+    },
+    {
+      "id": "12",
+      "naziv": "Optimizacija telekomunikacijskih stroškov",
+      "opis": "Pregled obstoječih poslovnih računov in združevanje službenih številk za znižanje mesečnih stroškov.",
+      "kategorija": "Poslovne rešitve",
+      "cena": 40,
+      "slika": "/poslovanje.png",
+      "razpolozljivost": true,
+      "trajanje": "45 minut"
+    },
+    {
+      "id": "13",
+      "naziv": "Vzpostavitev pisarniškega omrežja (Wi-Fi / LAN)",
+      "opis": "Nastavitev usmerjevalnika, varne brezžične povezave in žičnih povezav za stabilno delo v pisarni.",
+      "kategorija": "Poslovne rešitve",
+      "cena": 75,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": true,
+      "trajanje": "2 do 4 ure"
+    },
+    {
+      "id": "14",
+      "naziv": "Svetovanje pri nakupu poslovne računalniške opreme",
+      "opis": "Strokovna izbira prenosnikov, monitorjev in tiskalnikov glede na potrebe vašega podjetja in proračun.",
+      "kategorija": "Poslovne rešitve",
+      "cena": 30,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": true,
+      "trajanje": "30 do 45 minut"
+    },
+    {
+      "id": "15",
+      "naziv": "Vzpostavitev varnostnih kopij (backup) za podjetja",
+      "opis": "Nastavitev samodejnega shranjevanja pomembnih poslovnih dokumentov na zunanji disk ali v oblak.",
+      "kategorija": "Poslovne rešitve",
+      "cena": 65,
+      "slika": "/slika_poslovalnica.png",
+      "razpolozljivost": false,
+      "trajanje": "1 delovni dan"
+    }
+  ]
+}
